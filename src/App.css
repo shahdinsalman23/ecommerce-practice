@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+}
+
+a{
+  text-decoration: none;
+  color: #000;
+}
+
+ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-main{
+  padding: 20px 0;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.header-logo  h2{
+  margin: 0;
+}
+
+.header-links {
+  height: 100%;
+}
+
+.header-links ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  height: 100%;
+}
+
+.header-end {
+  height: 100%;
+}
+
+.header-end ul {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 15px;
+  height: 100%;
+  padding: 0px 10px 0px 0px;
+}
+
+button.hamburger-btn {
+    border: none;
+    background: transparent;
+    line-height: 30px;
+}
+
+/************ Mobile responsive Header CSS Start **************/
+
+
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 75%;
+  height: 100%;
+  background: #fff;
+  z-index: 9999;
+  transition: left 0.3s ease-in-out;
+}
+
+.mobile-menu.open {
+  left: 0;
+}
+
+.mobile-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #00000014;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+.mobile-menu ul li {
+    padding: 10px;
+    transition: all .6s ease;
+}
+
+.mobile-menu ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #000;
+    transition: all .6s ease;
+}
+
+.mobile-menu ul li:hover {
+    background: gray;
+}
+
+.mobile-menu ul li:hover a {
+    color: #fff;
+}
+
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mobile-menu-header button {
+  border: none;
+  background: transparent;
+  color: #000;
+}
+
+.mobile-menu-header button svg {
+  width: 30px;
+  height: 30px;
+}
+
+.hamburger-btn {
+  color: #000;
+  line-height: 50px;
+}
+
+.hamburger-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/************ Mobile responsive Header CSS End **************/
+
+
+.product-pg {
+  padding: 50px 0;
+}
+
+.cart-icon {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  padding: 2px 6px;
+}
